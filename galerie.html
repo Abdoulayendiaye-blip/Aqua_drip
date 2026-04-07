@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie — AquaDrip | Nos réalisations en irrigation goutte-à-goutte</title>
+  <meta name="description" content="Découvrez notre galerie de réalisations : installations d'irrigation goutte-à-goutte, champs irrigués, équipements professionnels et résultats agricoles." />
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="galerie.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>" />
+</head>
+<body>
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-icon">💧</span>
+        AquaDrip
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="index.html#produits" class="nav-link">Produits</a></li>
+        <li><a href="galerie.html" class="nav-link active">Galerie</a></li>
+        <li><a href="index.html#temoignages" class="nav-link">Témoignages</a></li>
+        <li><a href="index.html#contact" class="nav-link nav-cta">Demander un devis</a></li>
+      </ul>
+      <div class="nav-hamburger" id="nav-hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== GALLERY HERO ===== -->
+  <section class="gallery-hero">
+    <div class="gallery-hero-bg"></div>
+    <div class="container">
+      <span class="section-label" style="color: var(--green-300);">Notre galerie</span>
+      <h1 class="gallery-hero-title">Nos réalisations en images</h1>
+      <p class="gallery-hero-desc">
+        Explorez nos installations d'irrigation goutte-à-goutte à travers le Maroc. 
+        Chaque projet est une solution sur mesure pour des agriculteurs exigeants.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== FILTER TABS ===== -->
+  <section class="gallery-filters">
+    <div class="container">
+      <div class="filter-tabs" id="filter-tabs">
+        <button class="filter-tab active" data-filter="all">
+          <span class="filter-tab-icon">🖼️</span> Tout voir
+        </button>
+        <button class="filter-tab" data-filter="installations">
+          <span class="filter-tab-icon">🔧</span> Installations
+        </button>
+        <button class="filter-tab" data-filter="champs">
+          <span class="filter-tab-icon">🌾</span> Champs irrigués
+        </button>
+        <button class="filter-tab" data-filter="equipements">
+          <span class="filter-tab-icon">⚙️</span> Équipements
+        </button>
+        <button class="filter-tab" data-filter="resultats">
+          <span class="filter-tab-icon">🍅</span> Résultats
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY GRID ===== -->
+  <section class="gallery-section">
+    <div class="container">
+      <div class="gallery-grid" id="gallery-grid">
+
+        <!-- Row 1 -->
+        <div class="gallery-item gallery-item-wide" data-category="champs">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Banana_Drip_Irrigation_At_Chinawal.jpg" alt="Champ de cultures avec irrigation goutte-à-goutte" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Champs irrigués</span>
+              <h3>Irrigation maraîchère – Meknès</h3>
+              <p>5 hectares de cultures maraîchères équipées en goutte-à-goutte intégré</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="equipements">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Button_dripper.JPG" alt="Système de filtration pour irrigation" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Équipements</span>
+              <h3>Station de filtration</h3>
+              <p>Filtre à disques 120 mesh avec régulateur de pression</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="gallery-item" data-category="resultats">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Drip_Irrigation_T-tape.jpg" alt="Tomates mûres sur le plant" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Résultats</span>
+              <h3>Récolte de tomates</h3>
+              <p>Rendement augmenté de 40% grâce au goutte-à-goutte compensé</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item-tall" data-category="installations">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Irrigation_dripper.jpg" alt="Vue aérienne d'un champ irrigué" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Installations</span>
+              <h3>Vue aérienne – Kénitra</h3>
+              <p>Installation complète sur 12 hectares de fraises</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="champs">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Drip_emitter.jpg" alt="Rangées de cultures sous irrigation" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Champs irrigués</span>
+              <h3>Serres – Agadir</h3>
+              <p>Cultures sous serre avec système goutte-à-goutte suspendu</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="gallery-item" data-category="equipements">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Irrigation_dripper.jpg" alt="Raccords et connecteurs d'irrigation" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Équipements</span>
+              <h3>Connectique professionnelle</h3>
+              <p>Raccords à compression, vannes et accessoires PE</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item-wide" data-category="installations">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Banana_Drip_Irrigation_At_Chinawal.jpg" alt="Champ d'oliviers avec irrigation" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Installations</span>
+              <h3>Oliveraie irriguée – Fès</h3>
+              <p>800 oliviers équipés avec goutteurs individuels compensés 8L/h</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+        <!-- Row 4 -->
+        <div class="gallery-item" data-category="resultats">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Drip_Irrigation_T-tape.jpg" alt="Fraises fraîchement récoltées" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Résultats</span>
+              <h3>Fraises premium</h3>
+              <p>Production de qualité export grâce à la fertigation intégrée</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="installations">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Drip_emitter.jpg" alt="Jeunes plants avec goutte-à-goutte" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Installations</span>
+              <h3>Pépinière – Marrakech</h3>
+              <p>Micro-irrigation sur pépinière d'agrumes avec programmateur</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="champs">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Banana_Drip_Irrigation_At_Chinawal.jpg" alt="Vignoble avec irrigation au goutte-à-goutte" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Champs irrigués</span>
+              <h3>Vignoble – Benslimane</h3>
+              <p>Vignoble de 8 hectares avec fertigation automatisée</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+        <!-- Row 5 -->
+        <div class="gallery-item gallery-item-wide" data-category="resultats">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Button_dripper.JPG" alt="Récolte abondante de légumes" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Résultats</span>
+              <h3>Récolte abondante</h3>
+              <p>Des légumes sains et une production constante toute la saison</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="equipements">
+          <div class="gallery-image">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Drip_Irrigation_T-tape.jpg" alt="Système d'arrosage automatique" loading="lazy" />
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <span class="gallery-tag">Équipements</span>
+              <h3>Programmateur multi-zones</h3>
+              <p>Contrôle automatisé de 6 zones indépendantes via smartphone</p>
+            </div>
+            <button class="gallery-zoom-btn" aria-label="Agrandir">⛶</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="gallery-cta">
+    <div class="container">
+      <div class="gallery-cta-card">
+        <div class="gallery-cta-content">
+          <h2>Votre projet pourrait être le prochain</h2>
+          <p>Contactez-nous pour une étude gratuite de votre exploitation et rejoignez nos clients satisfaits.</p>
+        </div>
+        <a href="index.html#contact" class="btn btn-primary">
+          Demander un devis gratuit
+          <span class="btn-icon">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="color: var(--white); font-size: 1.3rem;">
+            <span class="nav-logo-icon">💧</span>
+            AquaDrip
+          </a>
+          <p>
+            Leader des solutions d'irrigation goutte-à-goutte pour l'agriculture moderne.
+            Nous accompagnons les agriculteurs vers une gestion de l'eau intelligente et durable.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-link" aria-label="Facebook">📘</a>
+            <a href="https://wa.me/221763596623" class="footer-social-link" target="_blank" aria-label="WhatsApp">💬</a>
+            <a href="#" class="footer-social-link" aria-label="YouTube">▶️</a>
+            <a href="#" class="footer-social-link" aria-label="Instagram">📷</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#produits">Produits</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="index.html#temoignages">Témoignages</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Produits</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#produits">Tuyaux goutteurs</a></li>
+            <li><a href="index.html#produits">Filtres & régulateurs</a></li>
+            <li><a href="index.html#produits">Programmateurs</a></li>
+            <li><a href="index.html#produits">Raccords</a></li>
+            <li><a href="index.html#produits">Kits complets</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Ressources</h4>
+          <ul class="footer-links">
+            <li><a href="#">Guide d'installation</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Vidéos tutoriels</a></li>
+            <li><a href="#">Politique de garantie</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 AquaDrip. Tous droits réservés.</span>
+        <span>Conçu avec 💧 pour l'agriculture durable</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Fermer">✕</button>
+    <button class="lightbox-prev" id="lightbox-prev" aria-label="Précédent">‹</button>
+    <button class="lightbox-next" id="lightbox-next" aria-label="Suivant">›</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightbox-img" />
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+    <div class="lightbox-counter" id="lightbox-counter"></div>
+  </div>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scroll-top" aria-label="Retour en haut">↑</button>
+
+  <script src="galerie.js"></script>
+</body>
+</html>
